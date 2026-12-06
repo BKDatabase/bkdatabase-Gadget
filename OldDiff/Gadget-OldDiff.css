@@ -1,0 +1,34 @@
+table.diff td {
+    padding: 0;
+}
+
+td.diff-marker {
+    color: black;
+    font-size: 1em;
+    font-weight: normal;
+}
+
+td.diff-context,
+td.diff-deletedline,
+td.diff-addedline {
+    border: none;
+    border-radius: 0;
+}
+
+td.diff-context {
+    background-color: #eee;
+}
+
+td.diff-deletedline {
+    background-color: #ffa;
+}
+
+td.diff-addedline {
+    background-color: #cfc;
+}
+
+td.diff-deletedline .diffchange,
+td.diff-addedline .diffchange {
+    background: transparent;
+    color: red;
+}

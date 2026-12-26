@@ -1,0 +1,36 @@
+/**
+ * Stylesheet for [[MediaWiki:Gadget-Vivarium.js]]
+ */
+.VivariumContainer {
+	position: relative;
+}
+.VivariumCanvas {
+	background: black;
+	display: block;
+}
+.VivariumMenu {
+	margin: 5px 0;
+}
+.VivariumButton {
+	cursor: pointer;
+	display: inline;
+	margin-right: 7px;
+	padding: 5px;
+}
+.VivariumButton.active {
+	background: white;
+}
+.VivariumCounter {
+	color: white;
+	font-size: small;
+	pointer-events: none;
+	position: absolute;
+	left: 5px;
+	text-shadow: 0 0 5px black;
+}
+.VivariumGenerationCounter {
+	top: 5px;
+}
+.VivariumPopulationCounter {
+	top: 20px;
+}
